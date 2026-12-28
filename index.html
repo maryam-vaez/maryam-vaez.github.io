@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page<\title>
+    <!-- importing Nunito font -->
+      <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap">
+    <!-- connecting the design file --> 
+      <link rel="stylesheet" href="style.css">
+    <!-- connecting the animation file --> 
+      <script defer src="scene.js"></script>
+  </head>
+    <body>
+      <header>
+        <details>
+          <summary>Menu</summary>
+           <nav>
+                <a href="#home">Home</a>
+                <a href="#pulse">Explore the signal</a>
+                <button id="motion">Pause motion</button>
+            </nav>
+        </details>
+    </header>
+      <main id="home">
+        <div class="scene">
+
+          <canvas aria-hidden="true"></canvas>
+
+           <div class="intro">
+             
+      <h1>Maryam Vez</h1>
+      <p>Engineer and PhD Researcher</p>
+           </div>
+           <!-- scroll -->
+          <a class="scroll" href="#pulse">
+            Scroll to explore
+            <span>↓</span>
+          </a>
+
+          <a class="back" href="#home">
+          ↑ Back to top
+          </a>
+        </div>
+        <div id="pulse"></div>
+      </main>
+    </body>
+    </html>
+          
